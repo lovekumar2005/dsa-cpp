@@ -1,4 +1,3 @@
-
 #include <iostream>
 #include <vector>
 using namespace std;
@@ -44,30 +43,20 @@ void merge(vector<int>& arr, int low, int mid, int high) {
 
 // Recursive Merge Sort
 void mergeSort(vector<int>& arr, int low, int high) {
-
-    // Base condition
     if (low >= high) {
         return;
     }
 
     int mid = low + (high - low) / 2;
 
-    // Divide the left half
     mergeSort(arr, low, mid);
-
-    // Divide the right half
     mergeSort(arr, mid + 1, high);
-
-    // Merge both sorted halves
     merge(arr, low, mid, high);
 }
 
 int main() {
-
     vector<int> arr = {38, 27, 43, 10, 5, 20};
-
     int n = arr.size();
-
     mergeSort(arr, 0, n - 1);
 
     cout << "Sorted Array: ";
