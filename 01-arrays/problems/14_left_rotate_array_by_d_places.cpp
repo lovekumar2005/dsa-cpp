@@ -47,8 +47,8 @@ int main(){
     cout << endl;
 
     //Brute force method (from line 52 - 64)
-    //TC: O(n) + O(n - d) + O(d) = O(n + d)
-    //SC: O(d)
+    //TC: O(n) + O(n - d) + O(d) = O(n + d) = O(n)
+    //SC: O(d) = O(n)
     // int temp[d];
     // for (int i = 0; i < d; i++){
     //     temp[i] = arr[i];
