@@ -1,5 +1,6 @@
 /*
     Problem: Find the Intersection of Two Sorted Arrays
+    LeetCode: 349
 
     Given two sorted arrays, find their common elements.
 
@@ -39,7 +40,9 @@ vector<int> findIntersection(int arr1[], int arr2[], int n1, int n2)
             j++;
         }
         else{
-            intersectionArr.push_back(arr1[i]);
+            if(intersectionArr.size() == 0 || intersectionArr.back() != arr1[i]){
+                intersectionArr.push_back(arr1[i]);
+            }
             i++;
             j++;
         }
