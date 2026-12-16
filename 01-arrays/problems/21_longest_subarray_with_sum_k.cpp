@@ -1,0 +1,46 @@
+#include <iostream>
+#include <algorithm>
+using namespace std;
+
+// Problem: Find the length of the longest subarray
+// whose sum is equal to k.
+
+int main() {
+    int arr[] = {1, 2, 3, 1, 1, 1, 1, 4, 2, 3};
+    int size = sizeof(arr) / sizeof(arr[0]);
+
+    int k = 3;
+
+
+    // Approach 1: Brute Force
+    // TC: O(n^2)
+    // SC: O(1)
+    int maxLength = 0;
+    for (int i = 0; i < size; i++) {
+        int sum = 0;
+
+        for (int j = i; j < size; j++) {
+            sum += arr[j];
+
+            if (sum == k) {
+                maxLength = max(maxLength, j - i + 1);
+            }
+        }
+    }
+
+    cout << "Longest subarray length: " << maxLength << endl;
+
+
+
+    // Approach 2: Better Approach
+    // Coming Soon...
+
+
+
+
+    // Approach 3: Optimal Approach
+    // Coming Soon...
+
+
+    return 0;
+}
