@@ -2,8 +2,7 @@
 #include <algorithm>
 using namespace std;
 
-// Problem: Find the length of the longest subarray
-// whose sum is equal to k.
+// Problem: Find the length of the longest subarray whose sum is equal to k.
 
 int main() {
     int arr[] = {1, 2, 3, 1, 1, 1, 1, 4, 2, 3};
