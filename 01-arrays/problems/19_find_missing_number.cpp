@@ -3,15 +3,14 @@
 using namespace std;
 
 // Problem: Find the missing number from 1 to n.
-// The array contains n-1 elements, with exactly one number missing.
+// The array contains n - 1 elements, with exactly one number missing.
 
 int main() {
     int n = 5;
     int arr[] = {1, 2, 3, 5};
 
     // Brute Force Approach
-    // TC: O(n^2)
-    // SC: O(1)
+    // TC: O(n^2) and SC: O(1)
 
     /*
     for (int i = 1; i <= n; i++) {
