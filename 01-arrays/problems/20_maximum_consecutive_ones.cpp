@@ -5,7 +5,7 @@ using namespace std;
 // Problem: Find the maximum number of consecutive 1s in an array.
 
 int main() {
-    int arr[] = {1, 1, 0, 1, 1, 1, 1, 0, 1};
+    int arr[] = {1, 1, 0, 1, 1, 1, 1, 0, 0};
     int size = sizeof(arr) / sizeof(arr[0]);
 
     int count = 0;
