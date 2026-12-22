@@ -33,16 +33,13 @@ int main() {
     cout << "Longest subarray length: " << maxLength << endl;
 
 
-
     // Approach 2: Better Approach
-    // Coming Soon...
-
-
+    // Attached in the next file: 21_longest_subarray_with_sum_k_part_b_better.cpp
 
 
     // Approach 3: Optimal Approach
-    // Coming Soon...
-
+    // Attached in the next file: 21_longest_subarray_with_sum_k_part_c_optimal.cpp
+    
 
     return 0;
 }
