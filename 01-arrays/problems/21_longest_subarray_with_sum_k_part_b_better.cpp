@@ -14,6 +14,8 @@
 //    Store only the first occurrence to get the longest subarray.
 //
 // TC: O(n log n) using map
+// TC: O(n) average case using unordered_map
+// TC: O(n^2) worst case using unordered_map due to hash collisions
 // SC: O(n)
 
 #include <iostream>
