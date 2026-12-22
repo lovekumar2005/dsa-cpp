@@ -31,7 +31,7 @@ int main() {
     for (int right = 0; right < size; right++) {
         sum += arr[right];
 
-        while (sum > k) {
+        while (sum > k && left <= right) {
             sum -= arr[left];
             left++;
         }
