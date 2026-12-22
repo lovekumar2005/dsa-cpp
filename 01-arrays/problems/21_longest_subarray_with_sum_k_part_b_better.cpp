@@ -17,7 +17,7 @@
 // SC: O(n)
 
 #include <iostream>
-#include <map>
+#include <unordered_map>
 #include <algorithm>
 using namespace std;
 
@@ -27,7 +27,7 @@ int main() {
 
     int k = 3;
 
-    map<long long, int> prefixSumMap;
+    unordered_map<long long, int> prefixSumMap;
 
     long long prefixSum = 0;
     int maxLength = 0;
