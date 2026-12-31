@@ -5,8 +5,7 @@
 // 1. Divide the array into smaller parts.
 // 2. Sort each part.
 // 3. Merge the sorted parts.
-// TC: O(n log n)
-// SC: O(n)
+// TC: O(n log n) and SC: O(n)
 //Note: You see code at 03-sorting/merge_sort.cpp
 
 // Approach 2: Better Approach (Counting)
