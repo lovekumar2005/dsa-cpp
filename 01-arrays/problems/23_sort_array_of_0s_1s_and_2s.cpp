@@ -14,7 +14,8 @@
 // 2. Fill the array with the counted number of 0s.
 // 3. Then fill it with the counted number of 1s.
 // 4. Finally, fill the remaining positions with 2s.
-// TC: O(n) and SC: O(1)
+// TC: O(n) 
+// SC: O(1)
 
 // Approach 3: Optimal Approach (Dutch National Flag Algorithm)
 // Explanation:
