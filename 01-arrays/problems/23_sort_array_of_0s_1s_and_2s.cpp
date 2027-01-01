@@ -29,7 +29,8 @@
 // 7. If arr[mid] == 2, swap it with arr[high]
 //    and decrease high. Do not increase mid because
 //    the swapped element still needs to be checked.
-// TC: O(n) and SC: O(1)
+// TC: O(n) 
+// SC: O(1)
 
 
 #include <iostream>
